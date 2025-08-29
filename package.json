@@ -1,0 +1,25 @@
+{
+  "name": "task_tracker1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "task": "bin/index.js"
+  },
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@inquirer/prompts": "^7.8.4",
+    "chalk": "^5.6.0",
+    "commander": "^14.0.0",
+    "table": "^6.9.0"
+  }
+}
